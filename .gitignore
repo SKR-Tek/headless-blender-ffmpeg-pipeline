@@ -7,3 +7,4 @@ assets/
 *.wav
 *.blend1
 __pycache__/
+scripts/
