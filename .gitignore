@@ -1,0 +1,9 @@
+renders/
+output/
+assets/
+*.mp4
+*.png
+*.mp3
+*.wav
+*.blend1
+__pycache__/
